@@ -12,6 +12,7 @@ public class EnemyMovement : MonoBehaviour
 
     [SerializeField] GameObject explosionEffect;
 
+    [SerializeField] private Animator animator;
     private UIManager ui;
     void Start()
     {
@@ -32,6 +33,10 @@ public class EnemyMovement : MonoBehaviour
             agent.SetDestination(player.position);
             
         }
+
+        float moveSpeed = agent.velocity.magnitude;
+
+        animator.SetBool("IsIdle", moveSpeed < 0.1f);
     }
 
     private void OnCollisionEnter(Collision collision)
@@ -42,6 +47,7 @@ public class EnemyMovement : MonoBehaviour
             GameObject explosionParticleSpawn = Instantiate(explosionEffect, explosionPos, Quaternion.identity);
             Destroy(explosionParticleSpawn, 2.0f);
             audioSource.PlayOneShot(explosion, 0.2f);
+            agent.speed = 0.0f;
 
         }
     }
