@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 2fbeca13a1a4566428db53771814700f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2130682663015615645
+    second: UFO_normal_0
+  - first:
+      213: -8985171605559020394
+    second: UFO_normal_1
+  - first:
+      213: -4392892571047570897
+    second: UFO_normal_2
+  - first:
+      213: 5746546086560677424
+    second: UFO_normal_3
+  - first:
+      213: -6631169920116810720
+    second: UFO_normal_4
+  - first:
+      213: 1388566299800996483
+    second: UFO_normal_5
+  - first:
+      213: 5065055380019401082
+    second: UFO_normal_6
+  - first:
+      213: 3275791932702790605
+    second: UFO_normal_7
+  - first:
+      213: 7888504852223041202
+    second: UFO_normal_8
+  - first:
+      213: -32255016688394169
+    second: UFO_normal_9
+  - first:
+      213: 6334454728066449135
+    second: UFO_normal_10
+  - first:
+      213: -6816095915967681757
+    second: UFO_normal_11
+  - first:
+      213: 6964559172289194386
+    second: UFO_normal_12
+  - first:
+      213: 1729974751490009889
+    second: UFO_normal_13
+  - first:
+      213: -8118799650615018879
+    second: UFO_normal_14
+  - first:
+      213: -7076373566714077151
+    second: UFO_normal_15
+  - first:
+      213: -8876742757682370533
+    second: UFO_normal_16
+  - first:
+      213: 6452793206302153309
+    second: UFO_normal_17
+  - first:
+      213: -5009254668338793163
+    second: UFO_normal_18
+  - first:
+      213: -5717296882699837144
+    second: UFO_normal_19
+  - first:
+      213: -4713613767870200749
+    second: UFO_normal_20
+  - first:
+      213: 7492738031703199373
+    second: UFO_normal_21
+  - first:
+      213: 5082342366922841222
+    second: UFO_normal_22
+  - first:
+      213: -6326257699028278064
+    second: UFO_normal_23
+  - first:
+      213: 9130064206757601566
+    second: UFO_normal_24
+  - first:
+      213: -2790344662816795380
+    second: UFO_normal_25
+  - first:
+      213: -2944121211601678378
+    second: UFO_normal_26
+  - first:
+      213: -8889713674029432641
+    second: UFO_normal_27
+  - first:
+      213: 1442324596086713719
+    second: UFO_normal_28
+  - first:
+      213: -1542295320119962420
+    second: UFO_normal_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UFO_normal_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 26
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363fed5286b4e62e0800000000000000
+      internalID: -2130682663015615645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_1
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 26
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6947abcb7024e4380800000000000000
+      internalID: -8985171605559020394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 25
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22d14e2b7f4903c0800000000000000
+      internalID: -4392892571047570897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_3
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 25
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e3cde1835dfbf40800000000000000
+      internalID: 5746546086560677424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_4
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c9e22571a59f3a0800000000000000
+      internalID: -6631169920116810720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_5
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a87b651bd254310800000000000000
+      internalID: 1388566299800996483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_6
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71dcb54801ba4640800000000000000
+      internalID: 5065055380019401082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_7
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc317da2863f57d20800000000000000
+      internalID: 3275791932702790605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_8
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be13b53e59997d60800000000000000
+      internalID: 7888504852223041202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_9
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7406014bb386d8ff0800000000000000
+      internalID: -32255016688394169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_10
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeb138830188e750800000000000000
+      internalID: 6334454728066449135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_11
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 24
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b61cda0ec5861a0800000000000000
+      internalID: -6816095915967681757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_12
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 25
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2996c79daa517a060800000000000000
+      internalID: 6964559172289194386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_13
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 25
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12be4f4eeda120810800000000000000
+      internalID: 1729974751490009889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_14
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 26
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ab686abba345f80800000000000000
+      internalID: -8118799650615018879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_15
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 26
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1202b0abbbbabcd90800000000000000
+      internalID: -7076373566714077151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_16
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 26
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1822dd2e797fc480800000000000000
+      internalID: -8876742757682370533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_17
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 27
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a91b69b3dec8950800000000000000
+      internalID: 6452793206302153309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_18
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 27
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535f2385b6d8b7ab0800000000000000
+      internalID: -5009254668338793163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_19
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8216a37d6c418a0b0800000000000000
+      internalID: -5717296882699837144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_20
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354c4bd7041e59eb0800000000000000
+      internalID: -4713613767870200749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_21
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e8ab6aa8d8bf760800000000000000
+      internalID: 7492738031703199373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_22
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c9a5f847b188640800000000000000
+      internalID: 5082342366922841222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_23
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4e6d3042e9438a0800000000000000
+      internalID: -6326257699028278064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_24
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11ab4cd50184be70800000000000000
+      internalID: 9130064206757601566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_25
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05d5e32054b649d0800000000000000
+      internalID: -2790344662816795380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_26
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 28
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df0ace4b516427d0800000000000000
+      internalID: -2944121211601678378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_27
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 27
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb00b80638461a480800000000000000
+      internalID: -8889713674029432641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_28
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 27
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dae80149a240410800000000000000
+      internalID: 1442324596086713719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UFO_normal_29
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 26
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc49089e39aa89ae0800000000000000
+      internalID: -1542295320119962420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UFO_normal_0: -2130682663015615645
+      UFO_normal_1: -8985171605559020394
+      UFO_normal_10: 6334454728066449135
+      UFO_normal_11: -6816095915967681757
+      UFO_normal_12: 6964559172289194386
+      UFO_normal_13: 1729974751490009889
+      UFO_normal_14: -8118799650615018879
+      UFO_normal_15: -7076373566714077151
+      UFO_normal_16: -8876742757682370533
+      UFO_normal_17: 6452793206302153309
+      UFO_normal_18: -5009254668338793163
+      UFO_normal_19: -5717296882699837144
+      UFO_normal_2: -4392892571047570897
+      UFO_normal_20: -4713613767870200749
+      UFO_normal_21: 7492738031703199373
+      UFO_normal_22: 5082342366922841222
+      UFO_normal_23: -6326257699028278064
+      UFO_normal_24: 9130064206757601566
+      UFO_normal_25: -2790344662816795380
+      UFO_normal_26: -2944121211601678378
+      UFO_normal_27: -8889713674029432641
+      UFO_normal_28: 1442324596086713719
+      UFO_normal_29: -1542295320119962420
+      UFO_normal_3: 5746546086560677424
+      UFO_normal_4: -6631169920116810720
+      UFO_normal_5: 1388566299800996483
+      UFO_normal_6: 5065055380019401082
+      UFO_normal_7: 3275791932702790605
+      UFO_normal_8: 7888504852223041202
+      UFO_normal_9: -32255016688394169
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
